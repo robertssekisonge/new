@@ -1,0 +1,33 @@
+WhatsApp Delivery Test - 10/10/2025, 7:22:02 PM
+
+Phone Number: +256700123456
+User: robs (robs@school.com)
+Password: test123
+
+WhatsApp URL:
+https://wa.me/256700123456?text=%F0%9F%94%90%20SUKROP%20ACADEMY%20Password%20Reset%0A%0AHello%20robs%2C%0A%0AYour%20password%20has%20been%20reset%20successfully.%0A%0A%F0%9F%94%91%20New%20Password%3A%20test123%0A%0A%F0%9F%93%B1%20Please%20login%20immediately%20with%20this%20password.%0A%F0%9F%9B%A1%EF%B8%8F%20For%20security%2C%20change%20your%20password%20after%20login.%0A%0A%F0%9F%8C%90%20Login%20URL%3A%20http%3A%2F%2Flocalhost%3A5173%2Flogin%0A%0ABest%20regards%2C%0ASUKROP%20ACADEMY%20Administration
+
+Message:
+🔐 SUKROP ACADEMY Password Reset
+
+Hello robs,
+
+Your password has been reset successfully.
+
+🔑 New Password: test123
+
+📱 Please login immediately with this password.
+🛡️ For security, change your password after login.
+
+🌐 Login URL: http://localhost:5173/login
+
+Best regards,
+SUKROP ACADEMY Administration
+
+Instructions:
+1. Copy the WhatsApp URL above
+2. Open it in a browser
+3. WhatsApp Web should open with the message pre-filled
+4. Send the message to test delivery
+
+Status: ✅ Test completed successfully

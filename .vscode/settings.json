@@ -1,0 +1,20 @@
+{
+    "files.exclude": {
+        "**/.env": false
+    },
+    "files.watcherExclude": {
+        "**/.env": false
+    },
+    "search.exclude": {
+        "**/.env": false
+    },
+    "files.associations": {
+        "*.env": "dotenv"
+    },
+    "files.autoSave": "onFocusChange",
+    "explorer.fileNesting.enabled": false,
+    "explorer.fileNesting.expand": false,
+    "explorer.fileNesting.patterns": {
+        "*.env": "${capture}.env"
+    }
+} 
